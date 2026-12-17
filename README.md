@@ -1,6 +1,7 @@
 ### BUS AGENCY SEAT BOOKING - GROUP VIII
 ----------------------------------------
 ### Team Table
-| Name                           | Matricule | Role                            | Email                            |
-| Brian-Austin Shiezi Mbe Jr     | FE25A036  | Project management              | brianaustin.mbe@gmail.com        |
-| Masango Paula Ebude.           | FE25A121  | Backend lead.                   | masangopaula08@gmail.com         |
+| Name                           | Matricule           | Role                            | Email                            |
+|--------------------------------|---------------------|---------------------------------|----------------------------------|
+| Brian-Austin Shiezi Mbe Jr     | FE25A036            | Project management              | brianaustin.mbe@gmail.com        |
+| Masango Paula Ebude.           | FE25A121            | Backend lead.                   | masangopaula08@gmail.com         |
