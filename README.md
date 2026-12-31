@@ -12,4 +12,4 @@
 | Glory-Anne Sombe Nganje     | FE25A225.          | Design (Lead)             | glorynganje@gmail.com.    |
 | Beze Ombaks Njulefeh Jones  | FE25A035           | Testing & QA (Lead)       | njulefehj@gmail.com       |
 | Mua Junior Tem              | FE25A137           | Project Management (Lead) | muajasontem@gmail.com     |
-| Mbaku Junior Williams Mudoh | williamsmbaku-arch | Analyst                   | FE25A124                  |
+| Mbaku Junior Williams Mudoh | FE25A124 | Analyst                   | williamsmbaku@gmail.com                 |
