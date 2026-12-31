@@ -14,3 +14,4 @@
 | Mua Junior Tem              | FE25A137           | Project Management (Lead) | muajasontem@gmail.com     |
 | Mbaku Junior Williams Mudoh | williamsmbaku-arch | Analyst                   | FE25A124                  |
 | Djeubi Jesse Karston Mc-Voma| FE25A050           | Release and documentation | jessedjeubi@gmail.com |
+| Mbaku Junior Williams Mudoh | FE25A124 | Analyst                   | williamsmbaku@gmail.com                 |
