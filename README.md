@@ -13,3 +13,4 @@
 | Beze Ombaks Njulefeh Jones  | FE25A035           | Testing & QA (Lead)       | njulefehj@gmail.com       |
 | Mua Junior Tem              | FE25A137           | Project Management (Lead) | muajasontem@gmail.com     |
 | Mbaku Junior Williams Mudoh | williamsmbaku-arch | Analyst                   | FE25A124                  |
+| Djeubi Jesse Karston Mc-Voma| FE25A050           | Release and documentation | jessedjeubi@gmail.com |
