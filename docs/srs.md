@@ -12,8 +12,6 @@
 | Prepared by | Project Analysis Team |
 | Approval status | Not yet approved by the agency or project team |
 
-> **Document status note:** This is a requirements baseline proposal, not an approved specification. Requirements, business rules, priorities and measurable quality targets must be reviewed with the project team and validated with the agency before design is frozen. Items identified as assumptions or open decisions must not be treated as confirmed agency policy.
-
 ---
 
 # 1. Introduction
